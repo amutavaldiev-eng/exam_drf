@@ -6,6 +6,7 @@ from django.contrib.auth.models import User
 from django.contrib.auth.decorators import login_required
 from .serializer import * 
 from django.core.paginator import Paginator
+from .models import *
 
 
 @api_view(["GET"])
